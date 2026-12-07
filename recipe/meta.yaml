@@ -1,4 +1,4 @@
-{% set version = "5.32.1" %}
+{% set version = "5.36.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/swagger_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/swagger/swagger_{{ version }}.tar.gz
-  sha256: 4ab81765300409609f59bac088850504d1da7c6785fd2d99bb5bbdbb19708422
+  sha256: 6de5224085d9f6ca8cbaa2a5a4be1ebb9f20cac388ba2dd184aae55dcdaafb0f
 
 build:
   number: 0
