@@ -3,7 +3,7 @@
 
 package:
   name: r-swagger
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6de5224085d9f6ca8cbaa2a5a4be1ebb9f20cac388ba2dd184aae55dcdaafb0f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
